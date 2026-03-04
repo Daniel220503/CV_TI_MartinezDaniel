@@ -9,105 +9,122 @@
 <body>
   <header class="header">
     <div class="container">
-      <h1 class="name">Nombre Apellido</h1>
-      <p class="role">Rol deseado (ej. Desarrollador Web Junior)</p>
-      <nav class="nav">
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#formacion">Formación</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
+     
     </div>
   </header>
 
-  <main class="main">
+  
+  <main class="main layout-cv">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="profile">
+      <img src=https://media.licdn.com/dms/image/v2/D4D03AQEHMjnL_NDZYA/profile-displayphoto-shrink_200_200/B4DZwCDJ3UJsAY-/0/1769560907668?e=1773878400&v=beta&t=mLtcv4ADov8GLZlMDqAztZ5eGHMhKIEPRIahiJRI9Q4 alt="Foto perfil" class="profile-img">
+      <h2>Daniel Martinez Romero</h2>
+      <p class="badge">Estudiante de Ingeniería en Sistemas</p>
+    </div>
+
+    <section class="section">
+      <h3>Formación</h3>
+      <p>Ingeniería en Sistemas Computacionales</p>
+      <small>2023 - Actualidad</small>
+    </section>
+
+    <section class="section">
+      <h3>Skills</h3>
+      <ul class="skills-list">
+        <li>C++</li>
+        <li>Java</li>
+        <li>C#</li>
+        <li>SQL</li>
+        <li>HTML / CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h3>Idiomas</h3>
+      <p>Español — Nativo</p>
+      <p>Inglés — Intermedio</p>
+    </section>
+  </aside>
+
+  <!-- CONTENIDO -->
+  <div class="content">
+
     <section id="sobre-mi" class="section">
-      <div class="container">
-        <h2>Sobre mí</h2>
-        <p>
-          Escribe aquí un resumen breve (3–5 líneas) sobre tu perfil, intereses en TI
-          y objetivos profesionales.
-        </p>
-      </div>
+      <h2>Sobre mí</h2>
+      <p>
+        Estudiante de Ingeniería en Sistemas con interés en desarrollo web y software.
+        Me gusta crear soluciones eficientes y aprender nuevas tecnologías.
+        Busco oportunidades para crecer profesionalmente.
+      </p>
     </section>
 
     <section id="habilidades" class="section">
-      <div class="container">
-        <h2>Habilidades</h2>
-        <h3>Habilidades técnicas</h3>
-        <ul class="skills-list">
-          <li>HTML5</li>
-          <li>CSS3</li>
-          <li>JavaScript</li>
-          <li>Git / GitHub</li>
-          <li>Docker (básico)</li>
-        </ul>
+      <h2>Habilidades</h2>
 
-        <h3>Habilidades blandas</h3>
-        <ul class="skills-list">
-          <li>Trabajo en equipo</li>
-          <li>Comunicación</li>
-          <li>Organización</li>
-          <li>Resolución de problemas</li>
-        </ul>
-      </div>
-    </section>
+      <h3>Técnicas</h3>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Git / GitHub</li>
+        <li>Docker básico</li>
+      </ul>
 
-    <section id="formacion" class="section">
-      <div class="container">
-        <h2>Formación académica</h2>
-        <article class="item">
-          <h3>Nombre del programa / carrera</h3>
-          <p>Institución educativa · Año de inicio – Año de fin (o Actualidad)</p>
-        </article>
-      </div>
+      <h3>Blandas</h3>
+      <ul class="skills-list">
+        <li>Trabajo en equipo</li>
+        <li>Comunicación</li>
+        <li>Resolución de problemas</li>
+        <li>Organización</li>
+      </ul>
     </section>
 
     <section id="proyectos" class="section">
-      <div class="container">
-        <h2>Proyectos</h2>
-        <article class="item">
-          <h3>Nombre del proyecto 1</h3>
-          <p>Breve descripción del proyecto (1–3 líneas).</p>
-          <a href="https://github.com/usuario/proyecto1" target="_blank" rel="noopener noreferrer">
-            Ver en GitHub
-          </a>
-        </article>
-        <article class="item">
-          <h3>Nombre del proyecto 2</h3>
-          <p>Breve descripción del proyecto (1–3 líneas).</p>
-          <a href="https://github.com/usuario/proyecto2" target="_blank" rel="noopener noreferrer">
-            Ver en GitHub
-          </a>
-        </article>
+      <h2>Proyectos</h2>
 
-        <p id="contador-proyectos" class="project-counter">
-          Total de proyectos: <span>2</span>
-        </p>
-      </div>
+      <article class="item">
+        <h3>Sistema Veterinario SAV</h3>
+        <p>Sistema en C# con base de datos para gestión de pacientes.</p>
+        <a href="#" target="_blank">Ver en GitHub</a>
+      </article>
+
+      <article class="item">
+        <h3>Aplicación mobile eckotrack ganador de cuarto lugar</h3>
+        <p>Aplicacion desarrollada flutter y con api google maps</p>
+        <a href="#" target="_blank">Ver en GitHub</a>
+      </article>
+
+      <p id="contador-proyectos" class="project-counter">
+        Total de proyectos: <span>2</span>
+      </p>
     </section>
 
     <section id="contacto" class="section">
-      <div class="container">
-        <h2>Contacto</h2>
-        <p>Email: <a href="mailto:tu.correo@ejemplo.com">tu.correo@ejemplo.com</a></p>
-        <ul class="social-list">
-          <li>
-            <a href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer">
-              GitHub
-            </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/tu-perfil" target="_blank" rel="noopener noreferrer">
-              LinkedIn
-            </a>
-          </li>
-          <!-- Agrega otras redes profesionales si las tienes -->
-        </ul>
-      </div>
+      <h2>Contacto</h2>
+      <p>Email: <a href="mailto:daniel@email.com">za230111456.tecmm.edu.mx</a></p>
+
+      <ul class="social-list">
+  <li>
+    <a href="https://github.com/Daniel220503" target="_blank">
+      GitHub
+    </a>
+  </li>
+
+  <li>
+    <a href="https://www.linkedin.com/in/alberto-daniel-martinez-romero-5831a13a9/" target="_blank">
+      LinkedIn
+    </a>
+  </li>
+</ul>
     </section>
-  </main>
+
+  </div>
+
+</main>
+          
 
   <footer class="footer">
     <div class="container">
